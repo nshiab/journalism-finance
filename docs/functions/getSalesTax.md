@@ -8,6 +8,8 @@
 
 > **getSalesTax**(`amount`, `province`, `year`): `object`
 
+Defined in: [getSalesTax.ts:61](https://github.com/nshiab/journalism-finance/blob/v2.0.5/src/finance/getSalesTax.ts#L61)
+
 Calculates the Canadian sales tax for a given amount, province, and year.
 
 ## Parameters
