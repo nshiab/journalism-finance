@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.5**](../index.md)
+[**Journalism Finance v2.0.6**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **simulateRentVsBuyMonteCarlo**(`parameters`, `options?`): `object`
 
-Defined in: [simulateRentVsBuyMonteCarlo.ts:421](https://github.com/nshiab/journalism-finance/blob/v2.0.5/src/finance/simulateRentVsBuyMonteCarlo.ts#L421)
+Defined in: [simulateRentVsBuyMonteCarlo.ts:421](https://github.com/nshiab/journalism-finance/blob/v2.0.6/src/finance/simulateRentVsBuyMonteCarlo.ts#L421)
 
 Performs a Monte Carlo simulation for a rent versus buy analysis tailored for a Canadian context.
 This function runs multiple iterations of the `simulateRentVsBuy` function, using stochastic paths

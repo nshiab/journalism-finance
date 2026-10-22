@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.5**](../index.md)
+[**Journalism Finance v2.0.6**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **getRentVsBuyCholeskyMatrix**(`data?`, `options?`): `number`[][]
 
-Defined in: [helpers/rentVsBuy/getRentVsBuyCholeskyMatrix.ts:70](https://github.com/nshiab/journalism-finance/blob/v2.0.5/src/finance/helpers/rentVsBuy/getRentVsBuyCholeskyMatrix.ts#L70)
+Defined in: [helpers/rentVsBuy/getRentVsBuyCholeskyMatrix.ts:70](https://github.com/nshiab/journalism-finance/blob/v2.0.6/src/finance/helpers/rentVsBuy/getRentVsBuyCholeskyMatrix.ts#L70)
 
 Generates a Cholesky decomposition matrix from historical variable data,
 formatted specifically for the `simulateRentVsBuyMonteCarlo` function.

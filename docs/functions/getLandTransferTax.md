@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.5**](../index.md)
+[**Journalism Finance v2.0.6**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **getLandTransferTax**(`city`, `propertyValue`, `year`, `firstTimeOwner?`): `number`
 
-Defined in: [getLandTransferTax.ts:122](https://github.com/nshiab/journalism-finance/blob/v2.0.5/src/finance/getLandTransferTax.ts#L122)
+Defined in: [getLandTransferTax.ts:122](https://github.com/nshiab/journalism-finance/blob/v2.0.6/src/finance/getLandTransferTax.ts#L122)
 
 Calculates the standard Land Transfer Tax (or equivalent registration fee)
 for a given city and property value based on 2026 tax frameworks.

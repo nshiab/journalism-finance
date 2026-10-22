@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.5**](../index.md)
+[**Journalism Finance v2.0.6**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **mortgageInsurancePremium**(`purchasePrice`, `downPayment`): `number`
 
-Defined in: [mortgageInsurancePremium.ts:47](https://github.com/nshiab/journalism-finance/blob/v2.0.5/src/finance/mortgageInsurancePremium.ts#L47)
+Defined in: [mortgageInsurancePremium.ts:47](https://github.com/nshiab/journalism-finance/blob/v2.0.6/src/finance/mortgageInsurancePremium.ts#L47)
 
 Calculates the mortgage insurance premium based on the property's purchase price and the down payment amount. This function is designed to reflect the premium rates typically applied in Canada, as outlined by institutions like the Financial Consumer Agency of Canada. The calculated premium is rounded to the nearest integer.
 

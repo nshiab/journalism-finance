@@ -1,8 +1,8 @@
-[**Journalism Finance v2.0.5**](index.md)
+[**Journalism Finance v2.0.6**](index.md)
 
 ***
 
-# Journalism Finance v2.0.5
+# Journalism Finance v2.0.6
 
 Financial calculations and data fetching.
 

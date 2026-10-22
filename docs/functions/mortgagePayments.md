@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.5**](../index.md)
+[**Journalism Finance v2.0.6**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **mortgagePayments**(`mortgageAmount`, `rate`, `paymentFrequency`, `term`, `amortizationPeriod`, `options?`): `object`[]
 
-Defined in: [mortgagePayments.ts:72](https://github.com/nshiab/journalism-finance/blob/v2.0.5/src/finance/mortgagePayments.ts#L72)
+Defined in: [mortgagePayments.ts:72](https://github.com/nshiab/journalism-finance/blob/v2.0.6/src/finance/mortgagePayments.ts#L72)
 
 Calculates and returns a detailed schedule of fixed-rate mortgage payments. This function is designed to provide a comprehensive breakdown of each payment, including the principal and interest portions, remaining balance, and cumulative amounts paid. It adheres to Canadian mortgage regulations, which typically require semi-annual compounding, but allows for customization of the compounding frequency.
 

@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.5**](../index.md)
+[**Journalism Finance v2.0.6**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **adjustToInflation**(`amount`, `amountCPI`, `targetCPI`, `options?`): `number`
 
-Defined in: [adjustToInflation.ts:36](https://github.com/nshiab/journalism-finance/blob/v2.0.5/src/finance/adjustToInflation.ts#L36)
+Defined in: [adjustToInflation.ts:36](https://github.com/nshiab/journalism-finance/blob/v2.0.6/src/finance/adjustToInflation.ts#L36)
 
 Adjusts a monetary amount for inflation using the Consumer Price Index (CPI).
 
