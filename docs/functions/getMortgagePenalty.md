@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.6**](../index.md)
+[**Journalism Finance v2.0.7**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **getMortgagePenalty**(`parameters`): `number`
 
-Defined in: [getMortgagePenalty.ts:49](https://github.com/nshiab/journalism-finance/blob/v2.0.6/src/finance/getMortgagePenalty.ts#L49)
+Defined in: [getMortgagePenalty.ts:49](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/getMortgagePenalty.ts#L49)
 
 Calculates the mortgage prepayment penalty.
 

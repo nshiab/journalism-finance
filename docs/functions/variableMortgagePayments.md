@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.6**](../index.md)
+[**Journalism Finance v2.0.7**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **variableMortgagePayments**(`mortgageAmount`, `rates`, `term`, `amortizationPeriod`, `options?`): `object`[]
 
-Defined in: [variableMortgagePayments.ts:45](https://github.com/nshiab/journalism-finance/blob/v2.0.6/src/finance/variableMortgagePayments.ts#L45)
+Defined in: [variableMortgagePayments.ts:45](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/variableMortgagePayments.ts#L45)
 
 Calculates and returns a detailed schedule of variable-rate monthly mortgage payments (VRM). This function models a Variable Rate Mortgage where the payment amount stays FIXED for the term, but rate changes affect how much goes to interest vs. principal. If rates rise too high, payments may not cover interest, causing negative amortization (balance increases).
 

@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.6**](../index.md)
+[**Journalism Finance v2.0.7**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **decodeMonteCarloMonthlyQuantiles**(`c`, `quantiles`): `object`[]
 
-Defined in: [decodeMonteCarloResults.ts:112](https://github.com/nshiab/journalism-finance/blob/v2.0.6/src/finance/decodeMonteCarloResults.ts#L112)
+Defined in: [decodeMonteCarloResults.ts:112](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/decodeMonteCarloResults.ts#L112)
 
 Decodes a columnar `monthlyQuantiles` result back into a flat record array.
 

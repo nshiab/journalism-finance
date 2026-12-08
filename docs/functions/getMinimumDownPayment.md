@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.6**](../index.md)
+[**Journalism Finance v2.0.7**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **getMinimumDownPayment**(`purchasePrice`, `options?`): `number`
 
-Defined in: [getMinimumDownPayment.ts:39](https://github.com/nshiab/journalism-finance/blob/v2.0.6/src/finance/getMinimumDownPayment.ts#L39)
+Defined in: [getMinimumDownPayment.ts:39](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/getMinimumDownPayment.ts#L39)
 
 Calculates the minimum down payment required for a property purchase in Canada, based on the purchase price.
 
