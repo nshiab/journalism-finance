@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.7**](../index.md)
+[**Journalism Finance v2.0.8**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **getYahooFinanceData**(`symbol`, `startDate`, `endDate`, `variable`, `interval`): `Promise`\<`object`[]\>
 
-Defined in: [getYahooFinanceData.ts:63](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/getYahooFinanceData.ts#L63)
+Defined in: [getYahooFinanceData.ts:63](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/getYahooFinanceData.ts#L63)
 
 Fetches historical prices or trading volume for a symbol from Yahoo Finance.
 

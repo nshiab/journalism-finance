@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.7**](../index.md)
+[**Journalism Finance v2.0.8**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **decodeMonteCarloValues**(`c`): `object`[]
 
-Defined in: [decodeMonteCarloResults.ts:72](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/decodeMonteCarloResults.ts#L72)
+Defined in: [decodeMonteCarloResults.ts:72](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/decodeMonteCarloResults.ts#L72)
 
 Decodes a columnar `values` result back into the original object-array shape.
 

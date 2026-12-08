@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.7**](../index.md)
+[**Journalism Finance v2.0.8**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **decodeMonteCarloWinners**(`w`): `object`[]
 
-Defined in: [decodeMonteCarloResults.ts:205](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/decodeMonteCarloResults.ts#L205)
+Defined in: [decodeMonteCarloResults.ts:205](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/decodeMonteCarloResults.ts#L205)
 
 Decodes `category` bytes into category names
 (0 = "renter", 1 = "buyerFixed", 2 = "buyerVariable").

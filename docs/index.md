@@ -1,4 +1,4 @@
-**Journalism Finance v2.0.7**
+**Journalism Finance v2.0.8**
 
 ***
 

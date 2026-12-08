@@ -1,4 +1,4 @@
-**Journalism Finance v2.0.7**
+**Journalism Finance v2.0.8**
 
 ***
 
@@ -73,7 +73,7 @@ Financial calculations and data fetching.
 
 > **adjustToInflation**(`amount`, `amountCPI`, `targetCPI`, `options?`): `number`
 
-Defined in: [adjustToInflation.ts:36](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/adjustToInflation.ts#L36)
+Defined in: [adjustToInflation.ts:36](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/adjustToInflation.ts#L36)
 
 Adjusts a monetary amount for inflation using the Consumer Price Index (CPI).
 
@@ -145,7 +145,7 @@ console.log(`A $45,000 salary in 1990 is equivalent to approximately ${adjustedS
 
 > **decodeMonteCarloMonthlyIterations**(`c`): `object`[]
 
-Defined in: [decodeMonteCarloResults.ts:23](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/decodeMonteCarloResults.ts#L23)
+Defined in: [decodeMonteCarloResults.ts:23](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/decodeMonteCarloResults.ts#L23)
 
 Decodes a columnar `monthlyIterations` result back into a flat object array.
 
@@ -188,7 +188,7 @@ applied by the `onRecord` callback during data collection.
 
 > **decodeMonteCarloMonthlyQuantiles**(`c`, `quantiles`): `object`[]
 
-Defined in: [decodeMonteCarloResults.ts:112](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/decodeMonteCarloResults.ts#L112)
+Defined in: [decodeMonteCarloResults.ts:112](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/decodeMonteCarloResults.ts#L112)
 
 Decodes a columnar `monthlyQuantiles` result back into a flat record array.
 
@@ -233,7 +233,7 @@ The same quantile levels passed to `options.monthlyQuantiles` (e.g. `[0, 0.5, 1]
 
 > **decodeMonteCarloValues**(`c`): `object`[]
 
-Defined in: [decodeMonteCarloResults.ts:72](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/decodeMonteCarloResults.ts#L72)
+Defined in: [decodeMonteCarloResults.ts:72](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/decodeMonteCarloResults.ts#L72)
 
 Decodes a columnar `values` result back into the original object-array shape.
 
@@ -269,7 +269,7 @@ Keys are variable names. Each `Float64Array` has size `iterations × months`.
 
 > **decodeMonteCarloWinners**(`w`): `object`[]
 
-Defined in: [decodeMonteCarloResults.ts:205](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/decodeMonteCarloResults.ts#L205)
+Defined in: [decodeMonteCarloResults.ts:205](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/decodeMonteCarloResults.ts#L205)
 
 Decodes `category` bytes into category names
 (0 = "renter", 1 = "buyerFixed", 2 = "buyerVariable").
@@ -308,7 +308,7 @@ Final `monthIndex` of the winning scenario for each iteration.
 
 > **decodeMonteCarloWinnerSnapshots**(`ws`): `object`[]
 
-Defined in: [decodeMonteCarloResults.ts:162](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/decodeMonteCarloResults.ts#L162)
+Defined in: [decodeMonteCarloResults.ts:162](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/decodeMonteCarloResults.ts#L162)
 
 Decodes a `winnerSnapshots` result into a flat record array.
 
@@ -374,7 +374,7 @@ Month indices of each snapshot (e.g. `[59, 119, 179, 239, 299]` for a 25-year si
 
 > **getIncomeTax**(`employmentIncome`, `province`, `year`, `options?`): `object`
 
-Defined in: [getIncomeTax.ts:996](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/getIncomeTax.ts#L996)
+Defined in: [getIncomeTax.ts:996](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/getIncomeTax.ts#L996)
 
 Calculates a comprehensive breakdown of Canadian federal and provincial income taxes, including capital gains.
 
@@ -562,7 +562,7 @@ getIncomeTax(80000, "Quebec", 2025, {
 
 > **getLandTransferTax**(`city`, `propertyValue`, `year`, `firstTimeOwner?`): `number`
 
-Defined in: [getLandTransferTax.ts:122](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/getLandTransferTax.ts#L122)
+Defined in: [getLandTransferTax.ts:122](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/getLandTransferTax.ts#L122)
 
 Calculates the standard Land Transfer Tax (or equivalent registration fee)
 for a given city and property value based on 2026 tax frameworks.
@@ -629,7 +629,7 @@ console.log(tax); // 4475
 
 > **getMinimumDownPayment**(`purchasePrice`, `options?`): `number`
 
-Defined in: [getMinimumDownPayment.ts:39](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/getMinimumDownPayment.ts#L39)
+Defined in: [getMinimumDownPayment.ts:39](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/getMinimumDownPayment.ts#L39)
 
 Calculates the minimum down payment required for a property purchase in Canada, based on the purchase price.
 
@@ -694,7 +694,7 @@ Reference: https://www.canada.ca/en/financial-consumer-agency/services/mortgages
 
 > **getMortgagePenalty**(`parameters`): `number`
 
-Defined in: [getMortgagePenalty.ts:49](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/getMortgagePenalty.ts#L49)
+Defined in: [getMortgagePenalty.ts:49](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/getMortgagePenalty.ts#L49)
 
 Calculates the mortgage prepayment penalty.
 
@@ -791,7 +791,7 @@ const penalty = getMortgagePenalty({
 
 > **getRentVsBuyCholeskyMatrix**(`data?`, `options?`): `number`[][]
 
-Defined in: [helpers/rentVsBuy/getRentVsBuyCholeskyMatrix.ts:70](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/helpers/rentVsBuy/getRentVsBuyCholeskyMatrix.ts#L70)
+Defined in: [helpers/rentVsBuy/getRentVsBuyCholeskyMatrix.ts:70](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/helpers/rentVsBuy/getRentVsBuyCholeskyMatrix.ts#L70)
 
 Generates a Cholesky decomposition matrix from historical variable data,
 formatted specifically for the `simulateRentVsBuyMonteCarlo` function.
@@ -916,7 +916,7 @@ const results = simulateRentVsBuyMonteCarlo({
 
 > **getSalesTax**(`amount`, `province`, `year`): `object`
 
-Defined in: [getSalesTax.ts:61](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/getSalesTax.ts#L61)
+Defined in: [getSalesTax.ts:61](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/getSalesTax.ts#L61)
 
 Calculates the Canadian sales tax for a given amount, province, and year.
 
@@ -982,7 +982,7 @@ Reference: https://www.retailcouncil.org/resources/quick-facts/sales-tax-rates-b
 
 > **getYahooFinanceData**(`symbol`, `startDate`, `endDate`, `variable`, `interval`): `Promise`\<`object`[]\>
 
-Defined in: [getYahooFinanceData.ts:63](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/getYahooFinanceData.ts#L63)
+Defined in: [getYahooFinanceData.ts:63](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/getYahooFinanceData.ts#L63)
 
 Fetches historical prices or trading volume for a symbol from Yahoo Finance.
 
@@ -1065,7 +1065,7 @@ If Yahoo rejects the request, returns no data, or provides invalid timestamps.
 
 > **mortgageInsurancePremium**(`purchasePrice`, `downPayment`): `number`
 
-Defined in: [mortgageInsurancePremium.ts:47](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/mortgageInsurancePremium.ts#L47)
+Defined in: [mortgageInsurancePremium.ts:47](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/mortgageInsurancePremium.ts#L47)
 
 Calculates the mortgage insurance premium based on the property's purchase price and the down payment amount. This function is designed to reflect the premium rates typically applied in Canada, as outlined by institutions like the Financial Consumer Agency of Canada. The calculated premium is rounded to the nearest integer.
 
@@ -1134,7 +1134,7 @@ try {
 
 > **mortgageMaxAmount**(`annualIncome`, `downPayment`, `rate`, `options?`): `object`
 
-Defined in: [mortgageMaxAmount.ts:77](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/mortgageMaxAmount.ts#L77)
+Defined in: [mortgageMaxAmount.ts:77](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/mortgageMaxAmount.ts#L77)
 
 Calculates the maximum affordable property purchase price and the corresponding mortgage amount a borrower can qualify for, based on their annual income, down payment, and current mortgage interest rates. This function is designed to simulate mortgage qualification criteria, taking into account various financial factors and debt service ratios.
 
@@ -1325,7 +1325,7 @@ console.log(customExpensesResults);
 
 > **mortgagePayments**(`mortgageAmount`, `rate`, `paymentFrequency`, `term`, `amortizationPeriod`, `options?`): `object`[]
 
-Defined in: [mortgagePayments.ts:72](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/mortgagePayments.ts#L72)
+Defined in: [mortgagePayments.ts:72](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/mortgagePayments.ts#L72)
 
 Calculates and returns a detailed schedule of fixed-rate mortgage payments. This function is designed to provide a comprehensive breakdown of each payment, including the principal and interest portions, remaining balance, and cumulative amounts paid. It adheres to Canadian mortgage regulations, which typically require semi-annual compounding, but allows for customization of the compounding frequency.
 
@@ -1457,7 +1457,7 @@ try {
 
 > **simulateRentVsBuy**(`parameters`, `options?`): (`object` & (\{ `effectiveInterestRate?`: `number`; `fixedRateAdjustment?`: `number`; `group`: `"monthlyExpenses"` \| `"cumulativeExpenses"`; `postedInterestRate?`: `number`; `variable`: `"mortgageCapital"` \| `"mortgageInterests"` \| `"rent"` \| `"insurance"` \| `"securityDeposit"` \| `"maintenance"` \| `"propertyTax"` \| `"condoFees"` \| `"downPayment"` \| `"purchaseFixedFees"` \| `"landTransferTax"` \| `"insurancePremiumTax"` \| `"tfsaFees"` \| `"stocksFees"`; `variableRateAdjustment?`: `number`; \} \| \{ `group`: `"monthlyGains"` \| `"cumulativeGains"`; `homeValue?`: `number`; `variable`: `"tfsaGains"` \| `"tfsaContribution"` \| `"stocksGains"` \| `"newStocks"` \| `"homeEquityGains"`; \} \| \{ `group`: `"assets"`; `variable`: `"securityDeposit"` \| `"tfsa"` \| `"stocks"` \| `"homeEquity"`; \} \| \{ `group`: `"summary"`; `variable`: `"balance"`; \} \| \{ `group`: `"summaryCumulative"`; `variable`: `"balance"` \| `"balanceAfterSelling"`; \} \| \{ `employmentIncome?`: `number`; `group`: `"saleCosts"`; `variable`: `"mortgageBalance"` \| `"stockTaxes"` \| `"homeSellingCommission"` \| `"homeSellingFixedFees"` \| `"mortgagePenalty"`; \} \| \{ `group`: `"saleNetGains"`; `variable`: `"securityDeposit"` \| `"stockSellingGains"` \| `"tfsaSellingGains"` \| `"homeSellingGains"`; \} \| \{ `group`: `"monthlyRecurringExpenses"`; `variable`: `"mortgageCapital"` \| `"mortgageInterests"` \| `"rent"` \| `"insurance"` \| `"maintenance"` \| `"propertyTax"` \| `"condoFees"` \| `"tfsaFees"` \| `"stocksFees"`; \} \| \{ `group`: `"monthlyNonRecurringExpenses"`; `variable`: `"securityDeposit"` \| `"downPayment"` \| `"purchaseFixedFees"` \| `"landTransferTax"` \| `"insurancePremiumTax"`; \} \| \{ `group`: `"totals"`; `variable`: `"monthlyExpenses"` \| `"cumulativeExpenses"` \| `"monthlyGains"` \| `"cumulativeGains"` \| `"assets"` \| `"saleCosts"` \| `"saleNetGains"` \| `"monthlyRecurringExpenses"` \| `"monthlyNonRecurringExpenses"`; \}))[]
 
-Defined in: [simulateRentVsBuy.ts:177](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/simulateRentVsBuy.ts#L177)
+Defined in: [simulateRentVsBuy.ts:177](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/simulateRentVsBuy.ts#L177)
 
 Simulates and compares the financial outcomes of renting versus buying a home over a specified number of years.
 This comprehensive simulation accounts for various factors including mortgage payments (fixed and variable),
@@ -1878,7 +1878,7 @@ const results = simulateRentVsBuy({
 
 > **simulateRentVsBuyMonteCarlo**(`parameters`, `options?`): `object`
 
-Defined in: [simulateRentVsBuyMonteCarlo.ts:421](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/simulateRentVsBuyMonteCarlo.ts#L421)
+Defined in: [simulateRentVsBuyMonteCarlo.ts:421](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/simulateRentVsBuyMonteCarlo.ts#L421)
 
 Performs a Monte Carlo simulation for a rent versus buy analysis tailored for a Canadian context.
 This function runs multiple iterations of the `simulateRentVsBuy` function, using stochastic paths
@@ -2654,7 +2654,7 @@ const results = simulateRentVsBuyMonteCarlo({
 
 > **variableMortgagePayments**(`mortgageAmount`, `rates`, `term`, `amortizationPeriod`, `options?`): `object`[]
 
-Defined in: [variableMortgagePayments.ts:45](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/variableMortgagePayments.ts#L45)
+Defined in: [variableMortgagePayments.ts:45](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/variableMortgagePayments.ts#L45)
 
 Calculates and returns a detailed schedule of variable-rate monthly mortgage payments (VRM). This function models a Variable Rate Mortgage where the payment amount stays FIXED for the term, but rate changes affect how much goes to interest vs. principal. If rates rise too high, payments may not cover interest, causing negative amortization (balance increases).
 

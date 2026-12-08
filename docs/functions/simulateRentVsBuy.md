@@ -1,4 +1,4 @@
-[**Journalism Finance v2.0.7**](../index.md)
+[**Journalism Finance v2.0.8**](../index.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **simulateRentVsBuy**(`parameters`, `options?`): (`object` & (\{ `effectiveInterestRate?`: `number`; `fixedRateAdjustment?`: `number`; `group`: `"monthlyExpenses"` \| `"cumulativeExpenses"`; `postedInterestRate?`: `number`; `variable`: `"mortgageCapital"` \| `"mortgageInterests"` \| `"rent"` \| `"insurance"` \| `"securityDeposit"` \| `"maintenance"` \| `"propertyTax"` \| `"condoFees"` \| `"downPayment"` \| `"purchaseFixedFees"` \| `"landTransferTax"` \| `"insurancePremiumTax"` \| `"tfsaFees"` \| `"stocksFees"`; `variableRateAdjustment?`: `number`; \} \| \{ `group`: `"monthlyGains"` \| `"cumulativeGains"`; `homeValue?`: `number`; `variable`: `"tfsaGains"` \| `"tfsaContribution"` \| `"stocksGains"` \| `"newStocks"` \| `"homeEquityGains"`; \} \| \{ `group`: `"assets"`; `variable`: `"securityDeposit"` \| `"tfsa"` \| `"stocks"` \| `"homeEquity"`; \} \| \{ `group`: `"summary"`; `variable`: `"balance"`; \} \| \{ `group`: `"summaryCumulative"`; `variable`: `"balance"` \| `"balanceAfterSelling"`; \} \| \{ `employmentIncome?`: `number`; `group`: `"saleCosts"`; `variable`: `"mortgageBalance"` \| `"stockTaxes"` \| `"homeSellingCommission"` \| `"homeSellingFixedFees"` \| `"mortgagePenalty"`; \} \| \{ `group`: `"saleNetGains"`; `variable`: `"securityDeposit"` \| `"stockSellingGains"` \| `"tfsaSellingGains"` \| `"homeSellingGains"`; \} \| \{ `group`: `"monthlyRecurringExpenses"`; `variable`: `"mortgageCapital"` \| `"mortgageInterests"` \| `"rent"` \| `"insurance"` \| `"maintenance"` \| `"propertyTax"` \| `"condoFees"` \| `"tfsaFees"` \| `"stocksFees"`; \} \| \{ `group`: `"monthlyNonRecurringExpenses"`; `variable`: `"securityDeposit"` \| `"downPayment"` \| `"purchaseFixedFees"` \| `"landTransferTax"` \| `"insurancePremiumTax"`; \} \| \{ `group`: `"totals"`; `variable`: `"monthlyExpenses"` \| `"cumulativeExpenses"` \| `"monthlyGains"` \| `"cumulativeGains"` \| `"assets"` \| `"saleCosts"` \| `"saleNetGains"` \| `"monthlyRecurringExpenses"` \| `"monthlyNonRecurringExpenses"`; \}))[]
 
-Defined in: [simulateRentVsBuy.ts:177](https://github.com/nshiab/journalism-finance/blob/v2.0.7/src/finance/simulateRentVsBuy.ts#L177)
+Defined in: [simulateRentVsBuy.ts:177](https://github.com/nshiab/journalism-finance/blob/v2.0.8/src/finance/simulateRentVsBuy.ts#L177)
 
 Simulates and compares the financial outcomes of renting versus buying a home over a specified number of years.
 This comprehensive simulation accounts for various factors including mortgage payments (fixed and variable),
