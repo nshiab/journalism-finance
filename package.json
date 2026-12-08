@@ -45,13 +45,13 @@
     "@nshiab/journalism-statistics": "^1.5.8"
   },
   "devDependencies": {
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.4",
     "typedoc": "0.28.20",
     "typedoc-github-theme": "0.4.0",
     "typedoc-plugin-llms-txt": "0.1.2",
-    "typedoc-plugin-markdown": "4.14.0",
+    "typedoc-plugin-markdown": "4.14.1",
     "typescript": "6.0.3",
-    "vite-plus": "1.2.0"
+    "vite-plus": "1.9.0"
   },
   "engines": {
     "node": ">=24.21.0"
