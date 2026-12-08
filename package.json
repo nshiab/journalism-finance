@@ -42,7 +42,7 @@
     "major": "npm version major"
   },
   "dependencies": {
-    "@nshiab/journalism-statistics": "^1.5.8"
+    "@nshiab/journalism-statistics": "^1.5.13"
   },
   "devDependencies": {
     "@types/node": "24.19.4",
